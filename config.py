@@ -58,7 +58,7 @@ YT_API_KEY = "sparrow123"
 
 UPSTREAM_REPO = getenv(
     "UPSTREAM_REPO",
-    "https://github.com/ppppprivate/fefesukku",
+    "https://github.com/legendtosu786/TSXCLONE",
 )
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "master")
 GIT_TOKEN = getenv(
